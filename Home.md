@@ -15,26 +15,21 @@ In order to maintain bookmark and achieve the functionality that I ask for, I pl
 Here is brief list of its features. 
 
 + Manage bookmarks by user
-
 > BSM is basing on membership. User need to register as its member at first and all the  functionality are not available until he has logged in.
 
 + Branch-based management
-
 > User can create/update bookmark repository by uploading chrome's bookmark to BSM. Each update will only merge the diff to the branch and all the commit will be recorded so that it's possible for user to switch to any version he wants. Actually, we call it go forward and back mechanism just as browser's go back/forward button.
 
 + Offline bookmarks
 > BSM will do crawling for each of the bookmark automatically so that user can access the resource behind the bookmark offline without being scared of resource unavailable.
 
 + Show summary for bookmark
-
 > User can add summary for each of bookmark and BSM will show title and summary of bookmark to user. This will help user have a better understanding of the resource and focus on what they are truly interested in.
 
 + Filter bookmarks by its organization
-
 > Currently, chrome's bookmark is organized by folder.  So it's reasonable to provide a folder-based filter mechanism that user can choose a folder to see the bookmark under that folder. Maybe we can provide multiple selection.
 
 + **Provide search functionality for bookmark**
-
 > Ideally, I want to provide search functionality for the whole website. User can search the specific bookmark according to the keywords he inputs.
 
 + Support for multiple bookmarks
