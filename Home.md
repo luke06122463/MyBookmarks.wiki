@@ -15,6 +15,7 @@ In order to maintain bookmark and achieve the functionality that I ask for, I pl
 Here is brief list of its features. 
 
 + Manage bookmarks by user
+
 > BSM is basing on membership. User need to register as its member at first and all the  functionality are not available until he has logged in.
 
 2)Branch-based management
