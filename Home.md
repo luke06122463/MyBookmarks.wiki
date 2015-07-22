@@ -4,9 +4,9 @@ One side, I love chrome's bookmark because it's so convenient to manage all the 
 
 + Considering the network condition of China, it's a great pain to re-open the bookmark since some request is hard to retrieve back, especially those resource whose server is outside of mainland.  Re-opening bookmark is time-consuming.
 
-3)You have no idea when your bookmark is no longer available. Maybe author deletes their article or maybe the website is blocked according to some policy.
++ You have no idea when your bookmark is no longer available. Maybe author deletes their article or maybe the website is blocked according to some policy.
 
-4)Since chrome has been driven out of China, we can't sync its bookmarks between different platform. I always worry about one day I may loss all of my bookmarks since it's not portable.
++ Since chrome has been driven out of China, we can't sync its bookmarks between different platform. I always worry about one day I may loss all of my bookmarks since it's not portable.
 
 All in all, chrome's bookmarks can't fully support my requirement. So I decide to maintain and extend the bookmarks all by myself.
 
@@ -14,8 +14,8 @@ In order to maintain bookmark and achieve the functionality that I ask for, I pl
 
 Here is brief list of its features. 
 
-1)Manage bookmarks by user
-BSM is basing on membership. User need to register as its member at first and all the  functionality are not available until he has logged in.
++ Manage bookmarks by user
+> BSM is basing on membership. User need to register as its member at first and all the  functionality are not available until he has logged in.
 
 2)Branch-based management
 User can create/update bookmark repository by uploading chrome's bookmark to BSM. Each update will only merge the diff to the branch and all the commit will be recorded so that it's possible for user to switch to any version he wants. Actually, we call it go forward and back mechanism just as browser's go back/forward button.
