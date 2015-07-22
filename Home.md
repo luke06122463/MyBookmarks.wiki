@@ -1,8 +1,8 @@
 One side, I love chrome's bookmark because it's so convenient to manage all the web resource I cherished. But on the other side, I can't help complaining its simplicity. Here is what bother me most:
 
-1 With several year's accumulation, it becomes extremely hard to find what I want from such a messy url collection. How many times I have to go through each of bookmark folders to find the target. What was worse, it's  very likely you have no idea to your bookmark until you open the url and see the resource.
++ With several year's accumulation, it becomes extremely hard to find what I want from such a messy url collection. How many times I have to go through each of bookmark folders to find the target. What was worse, it's  very likely you have no idea to your bookmark until you open the url and see the resource.
 
-2+ Considering the network condition of China, it's a great pain to re-open the bookmark since some request is hard to retrieve back, especially those resource whose server is outside of mainland.  Re-opening bookmark is time-consuming.
++ Considering the network condition of China, it's a great pain to re-open the bookmark since some request is hard to retrieve back, especially those resource whose server is outside of mainland.  Re-opening bookmark is time-consuming.
 
 3)You have no idea when your bookmark is no longer available. Maybe author deletes their article or maybe the website is blocked according to some policy.
 
