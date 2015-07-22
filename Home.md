@@ -1,4 +1,4 @@
-# One side, I love chrome's bookmark because it's so convenient to manage all the web resource I cherished. But on the other side, I can't help complaining its simplicity. Here is what bother me most:
+One side, I love chrome's bookmark because it's so convenient to manage all the web resource I cherished. But on the other side, I can't help complaining its simplicity. Here is what bother me most:
 
 + With several year's accumulation, it becomes extremely hard to find what I want from such a messy url collection. How many times I have to go through each of bookmark folders to find the target. What was worse, it's  very likely you have no idea to your bookmark until you open the url and see the resource.
 
@@ -33,7 +33,7 @@ Here is brief list of its features.
 
 > Currently, chrome's bookmark is organized by folder.  So it's reasonable to provide a folder-based filter mechanism that user can choose a folder to see the bookmark under that folder. Maybe we can provide multiple selection.
 
-+ Provide search functionality for bookmark
++ **Provide search functionality for bookmark**
 
 > Ideally, I want to provide search functionality for the whole website. User can search the specific bookmark according to the keywords he inputs.
 
