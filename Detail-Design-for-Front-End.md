@@ -35,3 +35,5 @@ CUI should contains the following modules (I have implemented them in my daily w
 * Localization (i18n/L10)
 
 * Route control
+
+* Error Handling
