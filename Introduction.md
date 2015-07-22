@@ -1,5 +1,3 @@
-##Introduction##
-
 One side, I love chrome's bookmark because it's so convenient to manage all the web resource I cherished. But on the other side, I can't help complaining its simplicity. Here is what bother me most:
 
 + With several year's accumulation, it becomes extremely hard to find what I want from such a messy url collection. How many times I have to go through each of bookmark folders to find the target. What was worse, it's  very likely you have no idea to your bookmark until you open the url and see the resource.
