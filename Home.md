@@ -1,1 +1,1 @@
-Welcome to the MyBookmarks wiki!
+Welcome to Bookmark Search Manager.
